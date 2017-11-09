@@ -49,4 +49,39 @@ Core API:
     },
     .....
     ]
-  
+
+###[2]. GET DETAILS FOR A PARTICULAR VENUE:
+        /api/get_venue/venue_shortname?your_token=token
+    {
+    "_id": "5a039f5c3c1b5931c4a53", 
+    "accounts": {
+      "stripe_account": ""
+    }, 
+    "company": {
+      "agent": "", 
+      "calendar_link": "", 
+      "company_email": "", 
+      "company_phone": "", 
+      "wiki_link": ""
+    }, 
+    "lat": "", 
+    "lng": "", 
+    "onboarding": {
+      "evp_builder": "", 
+      "proposal_template_link": "", 
+      "web_access": "Yes"
+    }, 
+    "service_type": "Standard", 
+    "short_name": "", 
+    "status": "active", 
+    "time_zone": "Eastern", 
+    "venue_meta": {
+      "venue_city": "Atlanta", 
+      "venue_phone": "", 
+      "venue_state": "Georgia", 
+      "venue_street": "", 
+      "venue_website": ""
+    }, 
+    "venue_name": "", 
+    "zip": ""
+    }
