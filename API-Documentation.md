@@ -14,8 +14,7 @@ Making GET Req:
 [1]. GET the list of All partner venues
      /api/get_venue/getall?your_token=token
 
-    [
-  {
+    [{
     "_id": "5a039f5c3c1b5931c4a53", 
     "accounts": {
       "stripe_account": ""
@@ -50,3 +49,4 @@ Making GET Req:
   },
    .....
     ]
+  
