@@ -46,7 +46,7 @@ Making GET Req:
     }, 
     "venue_name": "", 
     "zip": ""
-  },
-   .....
+    },
+    .....
     ]
   
