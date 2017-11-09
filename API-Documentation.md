@@ -2,16 +2,16 @@ _**Welcome to Map_Builder API v1 Documentation**_
 
 Core API:
 
-SETTING UP BASIC OAuth:
+##SETTING UP BASIC OAuth:
   To set up basic OAuth, post your username, password and a SECRET Key to: 
   /api/login
 
   The end point would generate a response object containing your API Key in the format:
   {'your_token":generated_token}
 
-Making GET Req:
+##Making GET Req:
 
-[1]. GET the list of All partner venues
+###[1]. GET the list of All partner venues
      /api/get_venue/getall?your_token=token
 
     [{
