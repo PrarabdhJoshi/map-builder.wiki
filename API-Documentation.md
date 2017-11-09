@@ -90,3 +90,7 @@ Core API:
      /api/addvenue?your_token=token
 
     Send JSON object through request form with authenticated request
+
+## Making PUT Res:
+    /api/put_venue?your_token=token
+    coming soon(Currently not a Requirement)
