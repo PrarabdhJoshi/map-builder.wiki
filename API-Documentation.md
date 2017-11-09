@@ -7,7 +7,7 @@ Core API:
   /api/login
 
   The end point would generate a response object containing your API Key in the format:
-  {'your_token":generated_token}
+  **{'your_token":generated_token}**
 
 ## Making GET Req:
 
@@ -85,3 +85,8 @@ Core API:
     "venue_name": "", 
     "zip": ""
     }
+
+## Making POST Req:
+     /api/addvenue?your_token=token
+
+    Send JSON object through request form with authenticated request
