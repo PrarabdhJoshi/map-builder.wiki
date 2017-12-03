@@ -17,9 +17,10 @@
 
 ## Search By Name Result:
 ### As you enter and select the venue by it's name, it results in a map UI showing the venue searched with:
-**Dark Logo Icon**: This indicated the location of the searched Venue
-**Light Logo Icon**: This indicates the other Venues Nearby the Searched Venue
-Clicking on either of these venues displays the name of the Venue.
+1. **Dark Logo Icon**: This indicates the location of the searched Venue
+2. **Light Logo Icon**: This indicates the other Venues Nearby the Searched Venue
+
+`Clicking on either of these venues displays the name of the Venue.`
 
 ![](https://github.com/PrarabdhJoshi/map-builer/blob/frontend/local_data/name_search.gif?raw=true)
 
