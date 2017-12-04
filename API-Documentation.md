@@ -1,19 +1,5 @@
 _**Welcome to Map_Builder API v1 Documentation**_
 
-## User Login
-
-### Endpoint:
-     /api/login
-### Method:
-     POST
-### Example Using CURL:
-     curl -H "Content-Type: application/json" -X POST -d '{"username":"xyz","password":"xyz"}' http://localhost:5000/api/user_login
-
-### Example Response:
-    HTTP/1.1 200 OK
-    Content-Type: application/json
-    [{'status':False}]
-
 ## Search All Venue Partners:
 
 ###  EndPoint
@@ -244,3 +230,17 @@ _**Welcome to Map_Builder API v1 Documentation**_
            "zip": "30342"
            }, 
     ]
+
+## User Login
+
+### Endpoint:
+     /api/login
+### Method:
+     POST
+### Example Using CURL:
+     curl -H "Content-Type: application/json" -X POST -d '{"username":"xyz","password":"xyz"}' http://localhost:5000/api/user_login
+
+### Example Response:
+    HTTP/1.1 200 OK
+    Content-Type: application/json
+    [{'status':False}]
