@@ -199,6 +199,8 @@ _**Welcome to Map_Builder API v1 Documentation**_
 
 ### Example Response:
     [
+      "status":200,
+      "data":
       {
         "_id": "5a1e0aa533840dae959", 
         "accounts": {
