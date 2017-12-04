@@ -151,7 +151,6 @@ _**Welcome to Map_Builder API v1 Documentation**_
     Python
     import requests
     data = {'api_dev_key':API_KEY,
-            'api_option':'paste',
             'venue_name':'venue_name',
             ......,
            }
@@ -163,6 +162,26 @@ _**Welcome to Map_Builder API v1 Documentation**_
       'status': 'venue added successfully'
     }   
 
-## Making PUT Res:
-    /api/put_venue?your_token=token
-    coming soon(Currently not a Requirement)
+## Edit Venue Details:
+
+### EndPoint
+    /api/update_venue/<string:short_name>
+
+### Method:
+    POST
+
+### Example Request:
+    Python
+    import requests
+    data = {'api_dev_key':API_KEY,
+            'venue_name':'venue_name',
+            ......,
+           }
+ 
+    r = requests.put(url = API_ENDPOINT, data = data)
+
+### Example Response:
+    {
+      'status': 'Venue Updated Successfully'
+    }   
+
