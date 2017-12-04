@@ -1,95 +1,167 @@
 _**Welcome to Map_Builder API v1 Documentation**_
 
-Core API:
+## User Login
 
-## SETTING UP BASIC OAuth:
-  To set up basic OAuth, post your username, password and a SECRET Key to: 
-  /api/login
+### Endpoint:
+     /api/login
+### Method:
+     POST
+### Example Using CURL:
+     curl -H "Content-Type: application/json" -X POST -d '{"username":"xyz","password":"xyz"}' http://localhost:5000/api/user_login
 
-  The end point would generate a response object containing your API Key in the format:
-  **{'your_token":generated_token}**
+### Example Response:
+    HTTP/1.1 200 OK
+    Content-Type: application/json
+    [{'status':False}]
 
-## Making GET Req:
+## Search All Venue Partners:
 
-### [1]. GET the list of All partner venues
+###  EndPoint
      /api/get_venue/getall?your_token=token
 
-    [{
-    "_id": "5a039f5c3c1b5931c4a53", 
-    "accounts": {
-      "stripe_account": ""
-    }, 
-    "company": {
-      "agent": "", 
-      "calendar_link": "", 
-      "company_email": "", 
-      "company_phone": "", 
-      "wiki_link": ""
-    }, 
-    "lat": "", 
-    "lng": "", 
-    "onboarding": {
-      "evp_builder": "", 
-      "proposal_template_link": "", 
-      "web_access": "Yes"
-    }, 
-    "service_type": "Standard", 
-    "short_name": "", 
-    "status": "active", 
-    "time_zone": "Eastern", 
-    "venue_meta": {
-      "venue_city": "Atlanta", 
-      "venue_phone": "", 
-      "venue_state": "Georgia", 
-      "venue_street": "", 
-      "venue_website": ""
-    }, 
-    "venue_name": "", 
-    "zip": ""
-    },
-    .....
-    ]
+### Method
+    GET
+### Example Request:
+    /api/get_venue/getall?your_token=token
 
-### [2]. GET DETAILS FOR A PARTICULAR VENUE:
-        /api/get_venue/venue_shortname?your_token=token
+### Example Response:
     {
-    "_id": "5a039f5c3c1b5931c4a53", 
-    "accounts": {
-      "stripe_account": ""
-    }, 
-    "company": {
-      "agent": "", 
-      "calendar_link": "", 
-      "company_email": "", 
-      "company_phone": "", 
-      "wiki_link": ""
-    }, 
-    "lat": "", 
-    "lng": "", 
-    "onboarding": {
-      "evp_builder": "", 
-      "proposal_template_link": "", 
-      "web_access": "Yes"
-    }, 
-    "service_type": "Standard", 
-    "short_name": "", 
-    "status": "active", 
-    "time_zone": "Eastern", 
-    "venue_meta": {
-      "venue_city": "Atlanta", 
-      "venue_phone": "", 
-      "venue_state": "Georgia", 
-      "venue_street": "", 
-      "venue_website": ""
-    }, 
-    "venue_name": "", 
-    "zip": ""
+        "status":200,
+        "data":
+        [
+            {
+                  "_id": "5a1e0aa23c1b593e931", 
+                   "accounts": {
+                                "stripe_account": "https://dashboard.stripe.com/applications/users/*****", 
+                                "stripe_activated": "Yes"
+                   }, 
+                   "company": {
+                               "agent": "Lucy Goss", 
+                               "calendar_link": "https://calendar.google.com/calendar/embed?src=calendar.google.com&ctz=America/New_York", 
+                               "company_email": "101-steak@***.com", 
+                               "company_phone": "770-731-####", 
+                               "wiki_link": ""
+                   }, 
+                   "loc": {
+                         "lng": -84.4784, 
+                         "lt": 33.86641
+                   }, 
+                   "onboarding": {
+                                  "evp_builder": "http://event-builder/?collector=1***&env=app&template_uuid=2*****9d93f", 
+                                  "proposal_template_link": "https://****/proposals/2*****332/edit", 
+                                  "web_access": "Yes"
+                    }, 
+                    "sales": {
+                                "market_type": "target market", 
+                                "types": "restaurant"
+                    }, 
+                    "service_type": "Standard", 
+                    "short_name": "101-steak", 
+                    "status": "active", 
+                    "time_zone": "Eastern", 
+                    "venue_meta": {
+                                   "logo": "https://s3.amazonaws.com/eventplicity-booking-agreement-images/prd/venues/101-steak/101-steak-logo-final.png", 
+                                   "photo": "https://s3.amazonaws.com/eventplicity-booking-agreement-images/prd/venues/101-steak/101-steak-hero-edited-1.jpg", 
+                                   "venue_city": "Atlanta", 
+                                   "venue_phone": "770-805-$###", 
+                                   "venue_state": "Georgia", 
+                                   "venue_street": "3621 Vinings Slope SE", 
+                                   "venue_website": "http://www.101steakatl.com/"
+                     }, 
+                     "venue_name": "101 Steak", 
+                     "zip": "30339"
+                     },
+                     ...
+                     }
+              ]
     }
+    
+## Search a Specific Venue:
+### EndPoint:
+    /api/get_venue/venue_shortname?your_token=token
 
-## Making POST Req:
-     /api/addvenue?your_token=token
+### Method
+    GET
 
-    Send JSON object through request form with authenticated request
+### Example Request:
+    /api/get_venue/venue_shortname?your_token=token
+
+### Example Response:
+   
+    {
+        "status":200,
+        "data":
+        [
+            {
+                  "_id": "5a1e0aa23c1b593e931", 
+                   "accounts": {
+                                "stripe_account": "https://dashboard.stripe.com/applications/users/*****", 
+                                "stripe_activated": "Yes"
+                   }, 
+                   "company": {
+                               "agent": "Lucy Goss", 
+                               "calendar_link": "https://calendar.google.com/calendar/embed?src=calendar.google.com&ctz=America/New_York", 
+                               "company_email": "101-steak@***.com", 
+                               "company_phone": "770-731-####", 
+                               "wiki_link": ""
+                   }, 
+                   "loc": {
+                         "lng": -84.4784, 
+                         "lt": 33.86641
+                   }, 
+                   "onboarding": {
+                                  "evp_builder": "http://event-builder/?collector=1***&env=app&template_uuid=2*****9d93f", 
+                                  "proposal_template_link": "https://****/proposals/2*****332/edit", 
+                                  "web_access": "Yes"
+                    }, 
+                    "sales": {
+                                "market_type": "target market", 
+                                "types": "restaurant"
+                    }, 
+                    "service_type": "Standard", 
+                    "short_name": "101-steak", 
+                    "status": "active", 
+                    "time_zone": "Eastern", 
+                    "venue_meta": {
+                                   "logo": "https://s3.amazonaws.com/eventplicity-booking-agreement-images/prd/venues/101-steak/101-steak-logo-final.png", 
+                                   "photo": "https://s3.amazonaws.com/eventplicity-booking-agreement-images/prd/venues/101-steak/101-steak-hero-edited-1.jpg", 
+                                   "venue_city": "Atlanta", 
+                                   "venue_phone": "770-805-$###", 
+                                   "venue_state": "Georgia", 
+                                   "venue_street": "3621 Vinings Slope SE", 
+                                   "venue_website": "http://www.101steakatl.com/"
+                     }, 
+                     "venue_name": "101 Steak", 
+                     "zip": "30339"
+                     }
+        ]
+    }    
+
+
+
+   
+## Add a Venue
+### EndPoint:
+    /api/addvenue?your_token=token
+
+### Method:
+    POST
+
+### Example Request:
+    Python
+    import requests
+    data = {'api_dev_key':API_KEY,
+            'api_option':'paste',
+            'venue_name':'venue_name',
+            ......,
+           }
+ 
+    r = requests.post(url = API_ENDPOINT, data = data)
+
+### Example Response:
+    {
+      'status': 'venue added successfully'
+    }   
 
 ## Making PUT Res:
     /api/put_venue?your_token=token
