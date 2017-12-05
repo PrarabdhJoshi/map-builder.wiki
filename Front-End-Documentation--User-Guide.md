@@ -2,12 +2,12 @@
 
 ## Signing Into the App:
 ### 1. Registered User Login/ Logout:
-    Employees can sign in using authenticated accounts in our Database by entering the correct credentials:
+Employees can sign in using authenticated accounts in our Database by entering the correct credentials:
 
 ![](https://github.com/PrarabdhJoshi/map-builer/blob/frontend/local_data/login_logout.gif)
 
 ### 2. Federated Sign In/ Signout:
-    The Employees can use their G-Suite credentials to Sign Into the App
+The Employees can use their G-Suite credentials to Sign Into the App
 
 ![](https://github.com/PrarabdhJoshi/map-builer/blob/frontend/local_data/fed_login.gif)
 
