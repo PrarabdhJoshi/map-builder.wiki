@@ -61,7 +61,7 @@ different Company Department Tabs and on clicking each tab, the department speci
 ## Prospect Client Search:
 
 ### This Page is Specifically Targeted to the Sales Team. The following are the Features of the Prospect Client Page:
-1. **Prospect Venue Autocomplete Option**: The Search Bar suggests any prospective Client on the Map. 
+1. **Prospect Venue Autocomplete Option**: The Search Bar implements Autocomplete option to suggest partner clients dynamically as you type. 
 2. **NearBy Search Result**: The Search Results in displaying the prospective client on the map and gives the information of all other of our Current Partners that are Nearby this Venue. 
 3. **Paginated View**:`Clicking the Map Results in a card-box layout that shows information about all the Nearby Venues in a Paginated View`
 
